@@ -1,12 +1,6 @@
-# robots.txt for YouTubeTranscriptGen.com
 User-agent: *
 Allow: /
-
-# Allow crawling of all resources (CSS, JS, images, fonts)
-Allow: /icons/
-Allow: /style/
-Allow: /scripts/
-Allow: /favicon.ico
-
-# Sitemap location
+Allow: /v1/reviews$
+Disallow: /v1/
+Disallow: /admin/
 Sitemap: https://youtubetranscriptgen.com/sitemap.xml
